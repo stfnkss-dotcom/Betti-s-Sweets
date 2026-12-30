@@ -5,7 +5,7 @@ const Footer = () => (
     <div className="max-w-[1200px] mx-auto px-5 grid gap-7 md:grid-cols-3">
       <div>
         <div className="script text-[28px] text-[var(--rose)] mb-2">Betti's Sweets</div>
-        <p className="text-[#86766a] text-sm">© {new Date().getFullYear()} Betti's Sweets<br />Handmade cakes • Salford, Manchester<br />Collection only</p>
+        <p className="text-[#837367] text-sm">© {new Date().getFullYear()} Betti's Sweets<br />Handmade cakes • Salford, Manchester<br />Collection only</p>
       </div>
       <div>
         <h3 className="font-semibold mb-3">Follow our work</h3>

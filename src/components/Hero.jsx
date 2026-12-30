@@ -1,13 +1,7 @@
 import { Instagram, MessageCircle } from 'lucide-react';
 
 const Hero = () => (
-  <main id="home" className="hero relative isolate border-b border-[#f1e7db]" role="main"
-    style={{
-      backgroundImage: "url('/IMG_4972.jpg'), linear-gradient(180deg, #fff8f0, #fff)",
-      backgroundSize: 'cover, cover',
-      backgroundPosition: 'center',
-      backgroundRepeat: 'no-repeat'
-    }}>
+  <section id="home" className="hero relative isolate border-b border-[#f1e7db]">
     <div className="max-w-[1200px] mx-auto px-5 grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-[30px] items-center py-12 lg:py-20">
       <div className="glass p-6 max-w-[720px]">
         <span className="inline-block bg-gradient-to-r from-[var(--blush)] to-[var(--peach)] px-3 py-1.5 rounded-full font-semibold border border-[#f3d5c4] text-sm">Salford • Manchester, UK</span>
@@ -20,6 +14,6 @@ const Hero = () => (
         </div>
       </div>
     </div>
-  </main>
+  </section>
 );
 export default Hero;

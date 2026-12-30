@@ -12,46 +12,29 @@ import './App.css';
 
 function App() {
   useEffect(() => {
-    const structuredData = {
-      "@context": "https://schema.org",
-      "@type": "Bakery",
-      "name": "Betti's Sweets",
-      "image": "https://www.bettissweets.co.uk/IMG_4972.jpg",
-      "url": "https://www.bettissweets.co.uk/",
-      "telephone": "+44 7761 297615",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Salford",
-        "addressRegion": "Greater Manchester",
-        "addressCountry": "GB"
-      },
-      "areaServed": "Manchester",
-      "sameAs": [
-        "https://www.instagram.com/betti_sweets/",
-        "https://www.facebook.com/share/15rjNJViaL/?mibextid=wwXIfr",
-        "https://www.tiktok.com/@bettis.sweets"
-      ]
-    };
+    // The browser may look for the fragment before React has mounted the sections.
+    const hash = window.location.hash;
+    const section = document.getElementById(hash.slice(1));
+    if (!section || !section.matches('main > section')) return;
 
-    const script = document.createElement('script');
-    script.type = 'application/ld+json';
-    script.textContent = JSON.stringify(structuredData);
-    document.head.appendChild(script);
-
-    return () => script.remove();
+    section.scrollIntoView({ behavior: 'instant' });
   }, []);
 
   return (
     <div className="min-h-screen">
       <Header />
-      <Hero />
-      <About />
-      <InstagramShowcase />
-      <FAQ />
-      <Allergens />
-      <Contact />
+      <main>
+        <Hero />
+        <About />
+        <InstagramShowcase />
+        <FAQ />
+        <Allergens />
+        <Contact />
+      </main>
       <Footer />
-      <FloatingInstagram />
+      <aside aria-label="Instagram">
+        <FloatingInstagram />
+      </aside>
     </div>
   );
 }

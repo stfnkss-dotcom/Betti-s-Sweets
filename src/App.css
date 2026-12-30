@@ -270,3 +270,22 @@
   }
 }
 
+
+.hero {
+  scroll-margin-top: 81px;
+  background-image: url('/IMG_4972.jpg'), linear-gradient(180deg, #fff8f0, #fff);
+  background-size: cover, cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.instagram-link {
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Keep the last email clear of the floating link, including on phones with a home indicator. */
+@media (max-width: 80rem) {
+  footer {
+    padding-bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px));
+  }
+}

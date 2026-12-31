@@ -9,7 +9,7 @@ const Hero = () => (
         <p className="script text-[clamp(24px,4.2vw,32px)] text-[var(--rose)]">Freshly baked for you.</p>
         <p className="text-[var(--text-muted)] my-3">Beautiful, handmade cakes for your special occasions. Made to order and available for collection in Salford.</p>
         <div className="flex gap-3 flex-wrap mt-5">
-          <a className="btn-gradient inline-flex items-center gap-2 px-5 py-3 rounded-full text-[var(--text-dark)] font-medium no-underline" href="https://wa.me/447761297615" target="_blank" rel="noopener noreferrer"><MessageCircle className="w-5 h-5" />Enquire on WhatsApp</a>
+          <a className="btn-gradient inline-flex items-center gap-2 px-5 py-3 rounded-full text-[var(--text-dark)] font-medium no-underline" href="https://wa.me/447864563143" target="_blank" rel="noopener noreferrer"><MessageCircle className="w-5 h-5" />Enquire on WhatsApp</a>
           <a className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white border border-[#eadfce] text-[var(--text-dark)] font-medium no-underline" href="https://www.instagram.com/betti_sweets/" target="_blank" rel="noopener noreferrer"><Instagram className="w-5 h-5" />See our cakes</a>
         </div>
       </div>

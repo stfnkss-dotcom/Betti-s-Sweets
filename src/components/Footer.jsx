@@ -18,10 +18,9 @@ const Footer = () => (
       <div>
         <h3 className="font-semibold mb-3">Contact</h3>
         <div className="flex flex-col items-start gap-2">
-          <a className="inline-flex items-center gap-2" href="https://wa.me/447761297615" target="_blank" rel="noopener noreferrer"><MessageCircle className="w-5 h-5" />WhatsApp</a>
-          <a className="inline-flex items-center gap-2" href="tel:+447761297615"><Phone className="w-5 h-5" />+44 7761 297615</a>
+          <a className="inline-flex items-center gap-2" href="https://wa.me/447864563143" target="_blank" rel="noopener noreferrer"><MessageCircle className="w-5 h-5" />WhatsApp</a>
+          <a className="inline-flex items-center gap-2" href="tel:+447864563143"><Phone className="w-5 h-5" />+44 7864 563143</a>
           <a className="inline-flex items-center gap-2 break-all" href="mailto:hello@bettissweets.co.uk"><Mail className="w-5 h-5 shrink-0" />hello@bettissweets.co.uk</a>
-          <a className="inline-flex items-center gap-2 break-all" href="mailto:cakes@bettissweets.co.uk"><Mail className="w-5 h-5 shrink-0" />cakes@bettissweets.co.uk</a>
         </div>
       </div>
     </div>

@@ -34,6 +34,8 @@
 }
 
 :root {
+  color-scheme: only light;
+
   /* Betti's Sweets Pastel Palette */
   --blush: #FADADD;
   --peach: #F6D0B1;
